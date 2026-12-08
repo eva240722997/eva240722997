@@ -20,7 +20,7 @@ eval-and-guardrail pipelines with human-in-the-loop approvals.
 
 | | |
 |---|---|
-| [**Vital**](https://github.com/eva240722997/vital) | A local-first health and fitness tracker. One vanilla-JS codebase ships as a self-hosted PWA and as native Android and iOS apps, with conflict-safe multi-device sync, GPS run tracking, Bluetooth smart-trainer rides and schema-validated LLM meal estimation. <br>`Node.js` `Capacitor` `Java` `Swift` `Claude API` `Web Bluetooth` |
+| [**Vital**](https://github.com/eva240722997/vital) | A local-first health and fitness tracker. One vanilla-JS codebase ships as a self-hosted PWA and as native Android and iOS apps, with conflict-safe multi-device sync, GPS run tracking, Bluetooth smart-trainer rides and schema-validated LLM meal estimation. <br>`Node.js` `Capacitor` `Java` `Swift` `Claude API` `Bluetooth LE` |
 | [**Family TV**](https://github.com/eva240722997/family-tv) | A self-hosted, ad-free video library for kids. It casts to TVs over Google Cast and DIAL, written from the protocol up, and has an Android TV app and an iPhone/iPad app. The Node server has no npm dependencies. <br>`Node.js` `yt-dlp` `ffmpeg` `Kotlin` `SwiftUI` |
 
 ### Tools I use
